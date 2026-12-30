@@ -1,0 +1,20 @@
+Lean (version 4.34.0, arm64-apple-darwin24.6.0, commit 293d5d0c0c3f3dded4688b3ccd6a33939ac5102b, Release)
+Checking Moments
+'base' does not depend on any axioms
+'table' does not depend on any axioms
+Checking Rates
+'overlapFormula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'tapered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'massSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Stability
+'Stable.dependence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stable.allLags' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Optimal
+'Recovery.sharpLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Bridge
+'Recovery.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recovery.threeStrides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recovery.weightSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Recovery.finiteUpper' depends on axioms: [propext, Classical.choice, Quot.sound]
+Five Lean modules passed

@@ -1,0 +1,7 @@
+'OMA.USp.I_eq_J' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.USp.trace_moment_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.USp.correctedMoments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.USp.sixth_ne_fourteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.USp.correctedTarget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.USp.counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.USp.mixedHaar' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,27 @@
+# Reconstructing a trace from adjacent powers in USp(6)
+
+Richard Sahlberg · 30 December 2026 · Unrefereed research note
+
+[Read the paper](Adjacent-traces.pdf) · [Reproduce the Lean proofs](lean/) · [Verification report](lean/Verification.txt) · [Haar checks](lean/Haar-verification.txt)
+
+Let $U$ have Haar probability distribution on $\mathrm{USp}(6)$ and write $T_j = \mathrm{tr}(U^j)$. How accurately can we estimate $T_1$ using products $T_j T_{j+1}$ at high degrees?
+
+For $N \ge 5$ consecutive products starting at degree $n \ge 9$, the minimum mean squared error over deterministic real weights of sum one has leading term $840/N^3$. Parabolic weights attain this leading constant.
+
+## Five findings
+
+1. [Three-way dependence](01-three-way-dependence/)
+2. [Cancellation of the residual covariance](02-residual-covariance/)
+3. [Sampling stride](03-sampling-stride/)
+4. [Parabolic weights](04-parabolic-weights/)
+5. [Optimal asymptotic constant](05-optimality/)
+
+## Supporting calculation
+
+[Haar integration and A138540](06-haar-and-a138540/) examines a separate question about powers of the ordinary trace. Lean verifies the 36 corrected moments through degree 35. The sixth moment is 15. The [prior disproof](https://github.com/lefttosolve2/open-math-agents/pull/255661) supplied the integration theorem adapted here.
+
+## Scope of verification
+
+Lean checks the signed determinant calculation and finite risk bounds. A second build proves a polynomial Haar integration formula and reduces mixed trace products to that formula. The paper connects these calculations analytically and derives the limit. The interpretation over primes assumes full Sato–Tate equidistribution.
+
+See [provenance and credits](lean/README.md#attribution-and-scope) for prior work and AI assistance.
