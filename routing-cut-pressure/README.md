@@ -2,6 +2,12 @@
 
 RahSwe · Unrefereed research note · Ordering and routing
 
+## Practical example in plain language
+
+A chip designer can count wires crossing each channel before routing a board. Equal wire-length statistics can hide twice the demand at one crossing.
+
+## Study materials
+
 [Illustrated paper](Paper.pdf) · [Lean proof](Proof.lean) · [Exhaustive search](check.py) · [Search results](results.txt)
 
 A line of workstations can need twice the simultaneous rightward capacity across one link under otherwise similar routing statistics. This measures a static demand across cuts and ignores transmission times.

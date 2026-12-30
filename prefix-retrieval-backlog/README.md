@@ -2,6 +2,12 @@
 
 RahSwe · Unrefereed research note · Ordering and routing
 
+## Practical example in plain language
+
+A picking team can simulate the retrieval order before choosing the size of its temporary holding area. Items arriving early may wait behind a missing item.
+
+## Study materials
+
 [Illustrated paper](Paper.pdf) · [Lean proof](Proof.lean) · [Exhaustive search](check.py) · [Search results](results.txt)
 
 An ordered retrieval system can have the same total disorder by standard rank statistics but need four extra units of cumulative holding at delivery milestones. This cost samples milestones rather than elapsed clock time.

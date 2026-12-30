@@ -2,6 +2,12 @@
 
 RahSwe · Unrefereed research note · Teams and resources
 
+## Practical example in plain language
+
+A laboratory can check whether three groups need the same two instruments before reserving time. Pairwise sharing reports can understate simultaneous contention.
+
+## Study materials
+
 [Illustrated paper](Paper.pdf) · [Lean proof](Proof.lean) · [Exhaustive search](check.py) · [Search results](results.txt)
 
 The same number of large pair overlaps can conceal a cluster of teams that share two specific dependencies. Procurement planning needs the identities behind the overlap counts.

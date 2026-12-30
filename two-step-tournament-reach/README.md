@@ -2,6 +2,12 @@
 
 RahSwe · Unrefereed research note · Pairwise competition
 
+## Practical example in plain language
+
+A ranking service can calculate which opponents each team can reach through at most two wins. Identical win counts can give different indirect coverage.
+
+## Study materials
+
 [Illustrated paper](Paper.pdf) · [Lean proof](Proof.lean) · [Exhaustive search](check.py) · [Search results](results.txt)
 
 A selection rule that accepts indirect comparisons of length two can exclude one participant or accept everyone. How wins connect matters even with a record of each level of cycle participation.

@@ -1,0 +1,4 @@
+Screens with a supporting segment 31 of 256
+Selected pair 198 state A (2, 2, 6, 1, 7, 6, 5) state B (7, 1, 1, 4, 5, 9, 4)
+Fixed, left and right plans (0, 6) (5, 6) (0, 5)
+Fixed worst regret 11 mixed worst expected regret 6

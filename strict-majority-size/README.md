@@ -2,6 +2,12 @@
 
 RahSwe · Unrefereed research note · Allocation and inequality
 
+## Practical example in plain language
+
+A voting platform can add the largest holdings in order until they exceed half before reporting how many voters could control a decision. A concentration score can miss this count.
+
+## Study materials
+
 [Illustrated paper](Paper.pdf) · [Lean proof](Proof.lean) · [Exhaustive search](check.py) · [Search results](results.txt)
 
 A board deciding whether two members can form a majority needs more information than the Gini coefficient and squared shares. This model assumes freely combinable votes and a strict majority rule.

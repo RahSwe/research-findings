@@ -2,6 +2,12 @@
 
 RahSwe · Unrefereed research note · Teams and resources
 
+## Practical example in plain language
+
+A factory can check whether two critical parts rely on the same backup vendor before accepting a supply plan. Individual backup counts may hide a common outage.
+
+## Study materials
+
 [Illustrated paper](Paper.pdf) · [Lean proof](Proof.lean) · [Exhaustive search](check.py) · [Search results](results.txt)
 
 A two-source procurement rule protects each part separately. It can still permit simultaneous loss of two parts after only two supplier failures. This is a worst-case calculation with no independence assumption.

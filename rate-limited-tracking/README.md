@@ -2,6 +2,12 @@
 
 RahSwe · Unrefereed research note · Systems with memory
 
+## Practical example in plain language
+
+A motor engineer can replay commands through the maximum movement per tick before choosing an actuator. A feasible endpoint alone can hide a missed intermediate target.
+
+## Study materials
+
 [Illustrated paper](Paper.pdf) · [Lean proof](Proof.lean) · [Exhaustive search](check.py) · [Search results](results.txt)
 
 Actuators often have a maximum change per update. A test set based only on short request patterns can understate the error of this simple tracking rule.

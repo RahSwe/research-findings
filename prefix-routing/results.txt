@@ -1,0 +1,13 @@
+x,charge,limit,slack
+1,61,320,259
+260,320,320,0
+261,321,320,-1
+percent surcharge,largest admissible x
+0,260
+1,256
+2,253
+5,244
+10,230
+15,218
+20,206
+25,196

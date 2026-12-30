@@ -2,6 +2,12 @@
 
 RahSwe · Unrefereed research note · Allocation and inequality
 
+## Practical example in plain language
+
+A cooperative can check each member’s voting share directly before relying on a two-thirds voting rule. Summary concentration measures can miss a blocking stake.
+
+## Study materials
+
 [Illustrated paper](Paper.pdf) · [Lean proof](Proof.lean) · [Exhaustive search](check.py) · [Search results](results.txt)
 
 A cooperative using this precise rule can have different blocking power at identical second and third moments. This models one voting rule without making claims about any organization.

@@ -2,6 +2,12 @@
 
 RahSwe · Unrefereed research note · Branching networks
 
+## Practical example in plain language
+
+A wireless installer can count sites reachable within two hops from each relay location. Checking the actual map may reveal a placement that reaches one more site.
+
+## Study materials
+
 [Illustrated paper](Paper.pdf) · [Lean proof](Proof.lean) · [Exhaustive search](check.py) · [Search results](results.txt)
 
 A relay with a strict two-link range can cover eight sites only in B. Even the full distribution of farthest-site distances misses the best short-range location.

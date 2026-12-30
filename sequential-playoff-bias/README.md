@@ -2,6 +2,12 @@
 
 RahSwe · Unrefereed research note · Pairwise competition
 
+## Practical example in plain language
+
+A tournament organizer can enumerate possible playing orders before choosing a sequential playoff. The draw changes the favorite’s chance even when match outcomes are fixed.
+
+## Study materials
+
 [Illustrated paper](Paper.pdf) · [Lean proof](Proof.lean) · [Exhaustive search](check.py) · [Search results](results.txt)
 
 A uniformly shuffled challenge ladder gives different advantages to the most successful contestant even after matching win scores, cycle participation and two-step reach. All match outcomes are fixed.

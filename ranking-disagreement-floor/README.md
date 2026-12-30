@@ -2,6 +2,12 @@
 
 RahSwe · Unrefereed research note · Pairwise competition
 
+## Practical example in plain language
+
+A competition organizer can count the results contradicted by the best possible ranking before using it for seeding. An extra contradiction can justify checking tied teams.
+
+## Study materials
+
 [Illustrated paper](Paper.pdf) · [Lean proof](Proof.lean) · [Exhaustive search](check.py) · [Search results](results.txt)
 
 A league can publish identical standings and common-opponent statistics while the best possible linear ranking contradicts an extra result. Pairwise data determine the unavoidable disagreement count.

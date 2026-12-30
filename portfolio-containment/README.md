@@ -2,6 +2,12 @@
 
 RahSwe · Unrefereed research note · Teams and resources
 
+## Practical example in plain language
+
+A library reviewing subscriptions can check whether a smaller collection is wholly included in another one. Pairwise overlap sizes alone may miss a redundant purchase.
+
+## Study materials
+
 [Illustrated paper](Paper.pdf) · [Lean proof](Proof.lean) · [Exhaustive search](check.py) · [Search results](results.txt)
 
 A catalog curator who wants to drop strict subsets must retain feature identities. Even the overlap histograms on both sides of the portfolio-by-feature table can miss the only redundant entry.

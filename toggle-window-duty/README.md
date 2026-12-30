@@ -2,6 +2,12 @@
 
 RahSwe · Unrefereed research note · Periodic signals
 
+## Practical example in plain language
+
+A battery controller designer can count actual state changes over complete windows before budgeting relay wear. Matching short patterns can hide an extra switch.
+
+## Study materials
+
 [Illustrated paper](Paper.pdf) · [Lean proof](Proof.lean) · [Exhaustive search](check.py) · [Search results](results.txt)
 
 A reset-and-count sensor samples the parity of arrivals. Equal spacing statistics can hide a change from six to eight active readouts per eleven starting positions.

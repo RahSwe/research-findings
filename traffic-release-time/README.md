@@ -2,6 +2,12 @@
 
 RahSwe · Unrefereed research note · Periodic signals
 
+## Practical example in plain language
+
+A road operator can replay the order of arriving vehicles before scheduling a lane reopening. The last blockage can clear later despite similar traffic summaries.
+
+## Study materials
+
 [Illustrated paper](Paper.pdf) · [Lean proof](Proof.lean) · [Exhaustive search](check.py) · [Search results](results.txt)
 
 A controller that reads only short traffic patterns and vehicle spacings can release a second wave too early. The example uses a deterministic single lane with no braking noise.

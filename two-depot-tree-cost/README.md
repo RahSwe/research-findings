@@ -2,6 +2,12 @@
 
 RahSwe · Unrefereed research note · Branching networks
 
+## Practical example in plain language
+
+A distributor can compare the total distance to the nearer of two depots for each candidate road tree before estimating fuel use. Aggregate distances may miss the difference.
+
+## Study materials
+
 [Illustrated paper](Paper.pdf) · [Lean proof](Proof.lean) · [Exhaustive search](check.py) · [Search results](results.txt)
 
 A distribution planner cannot choose the best total delivery distance from a trip-length histogram and node degrees alone. The assignment to the nearer depot depends on the branching layout.

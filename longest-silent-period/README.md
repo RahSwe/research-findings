@@ -2,6 +2,12 @@
 
 RahSwe · Unrefereed research note · Periodic signals
 
+## Practical example in plain language
+
+A telemetry operator can measure the longest gap between reports before setting a timeout. Typical short patterns may conceal a silence long enough to trigger a false alarm.
+
+## Study materials
+
 [Illustrated paper](Paper.pdf) · [Lean proof](Proof.lean) · [Exhaustive search](check.py) · [Search results](results.txt)
 
 A monitor that must receive at least one signal every five slots succeeds on A and fails on B. The distinction matters for periodic sampling plans with a hard maximum wait.

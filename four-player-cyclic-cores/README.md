@@ -2,6 +2,12 @@
 
 RahSwe · Unrefereed research note · Pairwise competition
 
+## Practical example in plain language
+
+A league analyst can count four-team groups in which every team can reach every other through wins. This reveals local cycles that season totals hide.
+
+## Study materials
+
 [Illustrated paper](Paper.pdf) · [Lean proof](Proof.lean) · [Exhaustive search](check.py) · [Search results](results.txt)
 
 A competition designer looking for small groups without an isolated top or bottom participant can find more choices in B. The full-field score counts and the number of two-step leaders are identical.

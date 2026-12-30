@@ -2,6 +2,12 @@
 
 RahSwe · 30 December 2026 · Unrefereed
 
+## Practical example in plain language
+
+A simulation team can measure accepted spin flips before choosing a sampling schedule. Two systems with the same equilibrium totals can behave differently during updates.
+
+## Study materials
+
 [Paper (PDF)](Paper.pdf) · [Lean certificate](Proof.lean) · [Python calculation](check.py) · [Results](results.txt)
 
 ![The two graphs give the same equilibrium counts but different average acceptance rates for proposed spin flips.](Figure.png)

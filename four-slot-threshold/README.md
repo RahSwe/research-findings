@@ -2,6 +2,12 @@
 
 RahSwe · Unrefereed research note · Systems with memory
 
+## Practical example in plain language
+
+A monitoring team can replay four readings at a time before approving a threshold alarm. A shorter test can miss an extra alert and understate staffing needs.
+
+## Study materials
+
 [Illustrated paper](Paper.pdf) · [Lean proof](Proof.lean) · [Exhaustive search](check.py) · [Search results](results.txt)
 
 A rolling alarm needs the continuation of a pattern. Logging every three-reading frequency can lose the only four-reading threshold crossing.

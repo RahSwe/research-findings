@@ -2,6 +2,12 @@
 
 RahSwe · 30 December 2026 · Unrefereed research note
 
+## Practical example in plain language
+
+An emergency planner can test the worst distance to the closer of two service centers. Matching distance histograms can still leave a neighborhood farther from help.
+
+## Study materials
+
 [Paper](Paper.pdf) · [Lean proof](Proof.lean) · [Python check](check.py) · [Results](results.txt)
 
 ## Two service zones need different reach

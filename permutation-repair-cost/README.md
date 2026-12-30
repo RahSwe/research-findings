@@ -2,6 +2,12 @@
 
 RahSwe · Unrefereed research note · Ordering and routing
 
+## Practical example in plain language
+
+A storage operator can decompose a misplaced block order into cycles before reserving maintenance time. Equal travel distances can require different numbers of exchanges.
+
+## Study materials
+
 [Illustrated paper](Paper.pdf) · [Lean proof](Proof.lean) · [Exhaustive search](check.py) · [Search results](results.txt)
 
 When rearranging numbered trays by pair exchanges, a histogram of travel distances misses whether errors form many short loops or a single long one.

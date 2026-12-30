@@ -2,6 +2,12 @@
 
 RahSwe · Unrefereed research note · Ordering and routing
 
+## Practical example in plain language
+
+During a warehouse relayout, find the longest sequence of pallets already in the right relative order. Leave those pallets in place to reduce moves.
+
+## Study materials
+
 [Illustrated paper](Paper.pdf) · [Lean proof](Proof.lean) · [Exhaustive search](check.py) · [Search results](results.txt)
 
 If items outside a sorted subsequence must be moved and reinserted, the minimum number moved drops from four to three. Every triple pattern count and every downward step location stays fixed.

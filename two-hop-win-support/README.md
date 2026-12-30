@@ -2,6 +2,12 @@
 
 RahSwe · Unrefereed research note · Pairwise competition
 
+## Practical example in plain language
+
+A sports analyst can check which direct wins also have a two-match chain supporting them before describing a result as well supported.
+
+## Study materials
+
 [Illustrated paper](Paper.pdf) · [Lean proof](Proof.lean) · [Exhaustive search](check.py) · [Search results](results.txt)
 
 In a pairwise comparison report, a direct result may also have an independent route through a third option. The number of such routes present at least once can change while every participant has the same cycle count.

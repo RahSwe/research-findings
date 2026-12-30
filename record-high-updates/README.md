@@ -2,6 +2,12 @@
 
 RahSwe · Unrefereed research note · Ordering and routing
 
+## Practical example in plain language
+
+A telemetry service can count every new peak in a trace before sizing a database that writes on record highs. First and last readings miss intermediate writes.
+
+## Study materials
+
 [Illustrated paper](Paper.pdf) · [Lean proof](Proof.lean) · [Exhaustive search](check.py) · [Search results](results.txt)
 
 A logger that writes only new records performs two writes on A and three on B. Triple counts summarize relative order without revealing when the running record becomes final.

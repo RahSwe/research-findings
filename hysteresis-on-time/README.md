@@ -2,6 +2,12 @@
 
 RahSwe · Unrefereed research note · Systems with memory
 
+## Practical example in plain language
+
+A cooling controller can replay a sensor trace through its actual on and off thresholds before estimating fan hours. The order of readings changes how long the switch stays on.
+
+## Study materials
+
 [Illustrated paper](Paper.pdf) · [Lean proof](Proof.lean) · [Exhaustive search](check.py) · [Search results](results.txt)
 
 A device with separate switching thresholds can spend an extra slot drawing power even when two records match in pair statistics and time-weighted input.

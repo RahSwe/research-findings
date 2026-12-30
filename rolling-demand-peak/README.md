@@ -2,6 +2,12 @@
 
 RahSwe · Unrefereed research note · Periodic signals
 
+## Practical example in plain language
+
+A facilities team can check six-slot electricity demand before setting a peak limit. Four-slot reports alone may miss the longer surge.
+
+## Study materials
+
 [Illustrated paper](Paper.pdf) · [Lean proof](Proof.lean) · [Exhaustive search](check.py) · [Search results](results.txt)
 
 A device rated for four bursts per six slots accepts A and rejects B. A short-window log and a complete pair-correlation record would give the same input to the rating decision.

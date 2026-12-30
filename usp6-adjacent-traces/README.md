@@ -2,6 +2,12 @@
 
 RahSwe · 30 December 2026 · Unrefereed research note
 
+## Practical example in plain language
+
+A numerical researcher estimating a missing matrix trace from high powers can put more weight on the middle observations. Test the estimator on simulated Haar matrices before using it for a different distribution.
+
+## Study materials
+
 [Read the paper](Adjacent-traces.pdf) · [Reproduce the Lean proofs](lean/) · [Verification report](lean/Verification.txt) · [Haar checks](lean/Haar-verification.txt)
 
 ![At 100 observations, the parabolic estimator gives the middle products much more weight than the endpoints.](Figure.png)

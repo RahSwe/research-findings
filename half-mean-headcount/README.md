@@ -2,6 +2,12 @@
 
 RahSwe · Unrefereed research note · Allocation and inequality
 
+## Practical example in plain language
+
+A grant administrator can count recipients below half the average payment directly before choosing an outreach budget. Three aggregate statistics can miss a recipient.
+
+## Study materials
+
 [Illustrated paper](Paper.pdf) · [Lean proof](Proof.lean) · [Exhaustive search](check.py) · [Search results](results.txt)
 
 A summary dashboard can report the same mean, spread and skewness while counting a different number below a relative threshold. This constructed cutoff is illustrative and does not define an official poverty measure.

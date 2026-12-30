@@ -2,6 +2,12 @@
 
 RahSwe · Unrefereed research note · Systems with memory
 
+## Practical example in plain language
+
+A help desk can replay arrivals through the staffing schedule and add up how many tickets wait each minute. This catches bursts that leave customers waiting longer.
+
+## Study materials
+
 [Illustrated paper](Paper.pdf) · [Lean proof](Proof.lean) · [Exhaustive search](check.py) · [Search results](results.txt)
 
 The same transition counts and lag products can conceal two additional item-slots of waiting. The calculation ends at the last observation and excludes any later draining period.

@@ -2,6 +2,12 @@
 
 RahSwe · Unrefereed research note · Systems with memory
 
+## Practical example in plain language
+
+A storage manager can replay inflow against available capacity before deciding when to release water. Identical input summaries can hide a spill.
+
+## Study materials
+
 [Illustrated paper](Paper.pdf) · [Lean proof](Proof.lean) · [Exhaustive search](check.py) · [Search results](results.txt)
 
 A small buffer can absorb every arrival in one schedule and overflow in the other. The order of withdrawal and clipping matters to this result.

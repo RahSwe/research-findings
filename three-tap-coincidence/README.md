@@ -2,6 +2,12 @@
 
 RahSwe · Unrefereed research note · Periodic signals
 
+## Practical example in plain language
+
+An electronics team can check simultaneous activity at three delays before tuning a coincidence trigger. Two-channel correlations can miss a trigger event.
+
+## Study materials
+
 [Illustrated paper](Paper.pdf) · [Lean proof](Proof.lean) · [Exhaustive search](check.py) · [Search results](results.txt)
 
 A trigger that listens at three delays can fire even when each delay pair looks ordinary. Testing a coincidence circuit requires traces that preserve the alignment of all three taps.

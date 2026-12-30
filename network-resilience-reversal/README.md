@@ -2,6 +2,12 @@
 
 RahSwe · 30 December 2026 · Unrefereed
 
+## Practical example in plain language
+
+A network planner can compare layouts when surviving sites are spread across rows or clustered in two rows. Choosing a layout from the survival probability of each site alone can favor the wrong network.
+
+## Study materials
+
 [Paper (PDF)](Paper.pdf) · [Lean certificate](Proof.lean) · [Python calculation](check.py) · [Results](results.txt)
 
 ![Connected survivor sets out of all possible sets under each failure pattern. Changing the pattern reverses the better network.](Figure.png)

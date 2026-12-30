@@ -2,6 +2,12 @@
 
 RahSwe · Unrefereed research note · Periodic signals
 
+## Practical example in plain language
+
+A utility can add the amount above a limit across each billing window before buying reserve capacity. A lower peak may still mean more total overload.
+
+## Study materials
+
 [Illustrated paper](Paper.pdf) · [Lean proof](Proof.lean) · [Exhaustive search](check.py) · [Search results](results.txt)
 
 A peak limit and a cumulative overload tariff rank these two schedules in opposite orders. A planner needs to specify which cost matters before comparing burst schedules.

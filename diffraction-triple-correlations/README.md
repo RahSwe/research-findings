@@ -2,6 +2,12 @@
 
 RahSwe · 30 December 2026 · Unrefereed
 
+## Practical example in plain language
+
+When two candidate crystal patterns fit the same measurements, request a scan spanning thirteen sites in the example ring. Repeating shorter scans cannot distinguish these candidates.
+
+## Study materials
+
 [Paper (PDF)](Paper.pdf) · [Lean certificate](Proof.lean) · [Python calculation](check.py) · [Results](results.txt)
 
 ![Two 72-site rings agree on every local word count through length twelve. A thirteen-site scan separates them.](Figure.png)

@@ -2,6 +2,12 @@
 
 RahSwe · Unrefereed research note · Teams and resources
 
+## Practical example in plain language
+
+A project manager can check all three rosters together before assigning a liaison. Every project pair can share a worker without one person knowing all three.
+
+## Study materials
+
 [Illustrated paper](Paper.pdf) · [Lean proof](Proof.lean) · [Exhaustive search](check.py) · [Search results](results.txt)
 
 A meeting scheduler must separate three mutually overlapping groups in B. Two alternating time slots suffice on the path in A. Participant load counts alone miss that third slot.

@@ -1,0 +1,23 @@
+import Std
+namespace Boundary
+-- x measures streams. Both sides use MiB.
+def charge (x : Nat) : Nat := 572*(x+1)
+def allowance : Nat := 4096
+
+theorem cutoff (x : Nat) : charge x ≤ allowance ↔ x ≤ 6 := by
+  unfold charge allowance
+  omega
+
+theorem adjacent : charge 6 = 4004 ∧ allowance = 4096 ∧
+    charge 7 = 4576 := by decide +kernel
+#print axioms cutoff
+#print axioms adjacent
+end Boundary
+-- Stress test on the stated inequality after common costs cancel.
+namespace Boundary
+theorem reserve (x : Nat) (h : 1 ≤ x) :
+    11 * charge x ≤ 10 * allowance ↔ x ≤ 5 := by
+  unfold charge allowance
+  omega
+#print axioms reserve
+end Boundary

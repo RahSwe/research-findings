@@ -2,6 +2,12 @@
 
 RahSwe · Unrefereed research note · Branching networks
 
+## Practical example in plain language
+
+A courier can sum route lengths from each candidate hub before placing a depot. Similar-looking branch networks can differ in the best total delivery distance.
+
+## Study materials
+
 [Illustrated paper](Paper.pdf) · [Lean proof](Proof.lean) · [Exhaustive search](check.py) · [Search results](results.txt)
 
 A planner given a complete histogram of trip lengths between all pairs can still misestimate the best central depot cost. The histogram forgets which trips share a starting point.

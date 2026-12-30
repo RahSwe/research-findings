@@ -2,6 +2,12 @@
 
 RahSwe · Unrefereed research note · Teams and resources
 
+## Practical example in plain language
+
+A clinic can match each on-call worker to a specific role before publishing the rota. Enough qualified people in each column can still leave two roles fighting for the same person.
+
+## Study materials
+
 [Illustrated paper](Paper.pdf) · [Lean proof](Proof.lean) · [Exhaustive search](check.py) · [Search results](results.txt)
 
 An employer can see the same training totals and pairwise overlap histogram while only one team can fill the shift. A matching check exposes a bottleneck that totals miss.

@@ -2,6 +2,12 @@
 
 RahSwe · Unrefereed research note · Ordering and routing
 
+## Practical example in plain language
+
+A conveyor operator can simulate one pass through a stack buffer before assigning a second sorting pass. Similar input disorder can leave different cleanup work.
+
+## Study materials
+
 [Illustrated paper](Paper.pdf) · [Lean proof](Proof.lean) · [Exhaustive search](check.py) · [Search results](results.txt)
 
 A last-in-first-out holding lane can reduce disorder without finishing a sort. Each remaining inversion costs one adjacent swap in a final cleanup pass.

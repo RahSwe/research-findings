@@ -2,6 +2,12 @@
 
 RahSwe · Unrefereed research note · Teams and resources
 
+## Practical example in plain language
+
+A response coordinator can combine each pair of teams’ skill lists before booking two crews. Individual coverage counts need not guarantee that all four tasks are covered.
+
+## Study materials
+
 [Illustrated paper](Paper.pdf) · [Lean proof](Proof.lean) · [Exhaustive search](check.py) · [Search results](results.txt)
 
 A dispatcher allowed two callouts needs a complete pair. Even counting how many other teams each team overlaps can miss whether the right capabilities coincide.

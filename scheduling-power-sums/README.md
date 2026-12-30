@@ -2,6 +2,12 @@
 
 RahSwe · 30 December 2026 · Unrefereed research note
 
+## Practical example in plain language
+
+A dispatcher can check actual job combinations before committing to a shift length. Even five matching workload summaries can hide an extra unit of required time.
+
+## Study materials
+
 [Paper](Paper.pdf) · [Lean proof](Proof.lean) · [Python check](check.py) · [Results](results.txt)
 
 ## Identical workload summaries can hide overtime

@@ -2,6 +2,12 @@
 
 RahSwe · 30 December 2026 · Unrefereed
 
+## Practical example in plain language
+
+A game designer testing nontransitive dice can use the bound to choose the smallest score range that permits the prescribed win cycle while keeping the requested moments equal.
+
+## Study materials
+
 [Paper (PDF)](Paper.pdf) · [Lean certificate](Proof.lean) · [Python calculation](check.py) · [Results](results.txt) · [General Lean proof](General/Sharp.lean)
 
 ![For fixed moment requirements an extra option increases the minimum alphabet only when the new option count is even.](Figure.png)

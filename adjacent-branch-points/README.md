@@ -2,6 +2,12 @@
 
 RahSwe · Unrefereed research note · Branching networks
 
+## Practical example in plain language
+
+A grid planner can flag directly connected high-degree junctions before scheduling maintenance. Counting the customers on each side of a cut can miss that dependence.
+
+## Study materials
+
 [Illustrated paper](Paper.pdf) · [Lean proof](Proof.lean) · [Exhaustive search](check.py) · [Search results](results.txt)
 
 A rule that flags direct links between branch points will flag only B. A report listing how many sites each single cut isolates cannot tell whether two busy junctions are immediate neighbors.

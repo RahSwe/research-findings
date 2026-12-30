@@ -4,6 +4,8 @@ Research notes, mathematical proofs and reproducible calculations by RahSwe.
 
 ## Research index
 
+[LLM efficiency and capacity](#llm-efficiency-and-capacity) · [Glimmer trial](slot-growth/Trial.md)
+
 Browse the [seven-field comparisons](#finite-comparisons-across-seven-fields) or jump to [additional research](#additional-research), including the general tournament theorem and the USp(6) trace study.
 
 - [Periodic signals](#periodic-signals)
@@ -13,6 +15,107 @@ Browse the [seven-field comparisons](#finite-comparisons-across-seven-fields) or
 - [Allocation and inequality](#allocation-and-inequality)
 - [Pairwise competition](#pairwise-competition)
 - [Branching networks](#branching-networks)
+
+## LLM efficiency and capacity
+
+The collection has 100 studies. The 50 new notes below include 25 selected scheduling and allocation counterexamples and 25 engineering threshold calculations. They share methods. They do not establish 50 independent discoveries or measured speedups. Every study has a practical example in its directory.
+
+**Start with Glimmer** · [Offline capacity planner](slot-growth/planner.py) · [Experiment and settings](slot-growth/Trial.md) · [Mathematical proof](slot-growth/Proof.lean)
+
+At the same 4004 MiB target KV resize peak, the model permits four streams at 32768 tokens or six at 16384. Five at 18432 leave room for a 10% target surcharge. Other memory and latency constraints still apply. No live throughput test is claimed.
+
+The first three groups give the largest input passing each stated inequality. Timing inputs are hypothetical. In the remaining groups, regret means extra cost compared with knowing the workload in advance. The numbers compare a fixed choice with an optimal lottery in expectation over repeated independent decisions. Lower is better. These are selected synthetic examples, with no established novelty claim.
+
+
+### Glimmer capacity and memory
+
+| Study and application | Model result | Materials |
+|---|---|---|
+| [The fourth slot can cost seven](slot-growth/) | 33,803 context tokens | [Paper](slot-growth/Paper.pdf) · [Lean](slot-growth/Proof.lean) |
+| [Reserving slots before the first prompt](warm-reserve/) | 6 streams | [Paper](warm-reserve/Paper.pdf) · [Lean](warm-reserve/Proof.lean) |
+| [Trading unused context for a fifth stream](context-exchange/) | 22,755 context tokens | [Paper](context-exchange/Paper.pdf) · [Lean](context-exchange/Proof.lean) |
+| [When two context pools pay for themselves](mixed-pools/) | 624 extra shared cost in MiB | [Paper](mixed-pools/Paper.pdf) · [Lean](mixed-pools/Proof.lean) |
+| [The one-row batch cliff](ring-boundary/) | 2,048 batch rows | [Paper](ring-boundary/Paper.pdf) · [Lean](ring-boundary/Proof.lean) |
+| [How much history to copy during a ramp](copy-amplification/) | 14,598 tokens per occupied slot | [Paper](copy-amplification/Paper.pdf) · [Lean](copy-amplification/Proof.lean) |
+| [Can packing a live window repay its scratch space?](ring-compaction/) | 79,872 scratch KiB per stream | [Paper](ring-compaction/Paper.pdf) · [Lean](ring-compaction/Proof.lean) |
+| [Eight saved conversations in four GiB](snapshot-envelope/) | 34,122 prefix tokens | [Paper](snapshot-envelope/Paper.pdf) · [Lean](snapshot-envelope/Proof.lean) |
+| [Reserving assistant history at cache admission](assistant-retention/) | 1 assistant layers | [Paper](assistant-retention/Paper.pdf) · [Lean](assistant-retention/Proof.lean) |
+| [Sharing a frozen prefix across snapshots](prefix-deltas/) | 958,464 additional overhead in KiB | [Paper](prefix-deltas/Paper.pdf) · [Lean](prefix-deltas/Proof.lean) |
+| [When to reuse complete snapshot chunks](chunk-reuse/) | 8,192 changed suffix tokens | [Paper](chunk-reuse/Paper.pdf) · [Lean](chunk-reuse/Proof.lean) |
+
+### Inference kernels and scheduling
+
+| Study and application | Model result | Materials |
+|---|---|---|
+| [Restoring a prefix versus recomputing it](restore-crossover/) | 105,216 fixed restore microseconds | [Paper](restore-crossover/Paper.pdf) · [Lean](restore-crossover/Proof.lean) |
+| [When full attention overtakes local attention](window-traffic/) | 6,144 history tokens | [Paper](window-traffic/Paper.pdf) · [Lean](window-traffic/Proof.lean) |
+| [A traffic budget for grouped query heads](grouped-read/) | 2 reads per shared row | [Paper](grouped-read/Paper.pdf) · [Lean](grouped-read/Proof.lean) |
+| [Limiting redundant attention tile reads](tile-halo/) | 256 tile overlap rows | [Paper](tile-halo/Paper.pdf) · [Lean](tile-halo/Proof.lean) |
+| [Bounded candidate transfer for exact greedy selection](logit-transfer/) | 1,578 candidates per partition | [Paper](logit-transfer/Paper.pdf) · [Lean](logit-transfer/Proof.lean) |
+| [How small can prefill slices get?](prefill-slicing/) | 256 launch overhead per slice in microseconds | [Paper](prefill-slicing/Paper.pdf) · [Lean](prefill-slicing/Proof.lean) |
+| [Keeping a decode deadline during prefill](decode-interleave/) | 942 prefill rows | [Paper](decode-interleave/Paper.pdf) · [Lean](decode-interleave/Proof.lean) |
+
+### Serving economics
+
+| Study and application | Model result | Materials |
+|---|---|---|
+| [How expensive may a verification round be?](draft-break-even/) | 11,760 round microseconds | [Paper](draft-break-even/Paper.pdf) · [Lean](draft-break-even/Proof.lean) |
+| [Do four more draft positions repay verification?](draft-extension/) | 787 extra round microseconds | [Paper](draft-extension/Paper.pdf) · [Lean](draft-extension/Proof.lean) |
+| [How much delay can batching tolerate?](batch-straggler/) | 2,600 extra wait in microseconds | [Paper](batch-straggler/Paper.pdf) · [Lean](batch-straggler/Proof.lean) |
+| [Clearing a burst before the next arrival](queue-drain/) | 66 new tokens per second | [Paper](queue-drain/Paper.pdf) · [Lean](queue-drain/Proof.lean) |
+| [When a cache hit justifies a longer queue](prefix-routing/) | 260 extra queue milliseconds | [Paper](prefix-routing/Paper.pdf) · [Lean](prefix-routing/Proof.lean) |
+| [A transfer budget for split inference](pipeline-link/) | 3,072 link setup microseconds | [Paper](pipeline-link/Paper.pdf) · [Lean](pipeline-link/Proof.lean) |
+| [When to keep an adapter resident](adapter-amortization/) | 30 idle seconds | [Paper](adapter-amortization/Paper.pdf) · [Lean](adapter-amortization/Proof.lean) |
+
+### KV memory and prefix reuse
+
+| Study and application | Model result | Materials |
+|---|---|---|
+| [Which KV pages should stay resident?](kv-page-residency/) | 11 to 84/13 regret units | [Paper](kv-page-residency/Paper.pdf) · [Lean](kv-page-residency/Proof.lean) |
+| [When to drain a cache write queue](cache-flush-timing/) | 70 to 923/22 regret units | [Paper](cache-flush-timing/Paper.pdf) · [Lean](cache-flush-timing/Proof.lean) |
+| [Where to split a KV allocation](kv-slab-waste/) | 48 to 25 regret units | [Paper](kv-slab-waste/Paper.pdf) · [Lean](kv-slab-waste/Proof.lean) |
+| [Allocating split attention workers](attention-worker-split/) | 16 to 102/11 regret units | [Paper](attention-worker-split/Paper.pdf) · [Lean](attention-worker-split/Proof.lean) |
+| [Two checkpoints for nested prompts](nested-prefix-cuts/) | 10 to 84/13 regret units | [Paper](nested-prefix-cuts/Paper.pdf) · [Lean](nested-prefix-cuts/Proof.lean) |
+
+### Serving and prefill
+
+| Study and application | Model result | Materials |
+|---|---|---|
+| [Batch cuts that limit padding](prompt-padding/) | 3 to 20/9 regret units | [Paper](prompt-padding/Paper.pdf) · [Lean](prompt-padding/Proof.lean) |
+| [Choosing three compiled shapes](graph-shape-menu/) | 26 to 1148/69 regret units | [Paper](graph-shape-menu/Paper.pdf) · [Lean](graph-shape-menu/Proof.lean) |
+| [Reserving two large prefill slices](prefill-burst-slots/) | 9 to 35/6 regret units | [Paper](prefill-burst-slots/Paper.pdf) · [Lean](prefill-burst-slots/Proof.lean) |
+| [Ordering four time-sensitive requests](decode-deadlines/) | 4 to 35/12 regret units | [Paper](decode-deadlines/Paper.pdf) · [Lean](decode-deadlines/Proof.lean) |
+| [Ordering a two-stage handoff](prefill-decode-handoff/) | 3 to 5/2 regret units | [Paper](prefill-decode-handoff/Paper.pdf) · [Lean](prefill-decode-handoff/Proof.lean) |
+
+### Mixture of experts
+
+| Study and application | Model result | Materials |
+|---|---|---|
+| [Where to duplicate two experts](expert-replication/) | 56 to 255/8 regret units | [Paper](expert-replication/Paper.pdf) · [Lean](expert-replication/Proof.lean) |
+| [Balancing expert placement and transfers](expert-boundaries/) | 11 to 39/5 regret units | [Paper](expert-boundaries/Paper.pdf) · [Lean](expert-boundaries/Proof.lean) |
+| [Six places for staged expert work](expert-staging/) | 6 to 24/5 regret units | [Paper](expert-staging/Paper.pdf) · [Lean](expert-staging/Proof.lean) |
+| [Partitioning a routed expert chain](expert-group-load/) | 92 to 3024/55 regret units | [Paper](expert-group-load/Paper.pdf) · [Lean](expert-group-load/Proof.lean) |
+| [Which load spikes deserve prefetch?](expert-prefetch-timing/) | 6 to 56/15 regret units | [Paper](expert-prefetch-timing/Paper.pdf) · [Lean](expert-prefetch-timing/Proof.lean) |
+
+### Drafting and adapters
+
+| Study and application | Model result | Materials |
+|---|---|---|
+| [Setting draft quotas under uncertain acceptance](draft-quota/) | 26 to 252/11 regret units | [Paper](draft-quota/Paper.pdf) · [Lean](draft-quota/Proof.lean) |
+| [Selecting verification candidates](verification-contention/) | 48 to 4081/130 regret units | [Paper](verification-contention/Paper.pdf) · [Lean](verification-contention/Proof.lean) |
+| [Choosing two resident adapters](adapter-residency/) | 11 to 6 regret units | [Paper](adapter-residency/Paper.pdf) · [Lean](adapter-residency/Proof.lean) |
+| [Grouping adapter ranks for scratch space](adapter-scratch/) | 58 to 1260/41 regret units | [Paper](adapter-scratch/Paper.pdf) · [Lean](adapter-scratch/Proof.lean) |
+| [Dividing speculative tree width](draft-tree-width/) | 8 to 81/16 regret units | [Paper](draft-tree-width/Paper.pdf) · [Lean](draft-tree-width/Proof.lean) |
+
+### Training and parallelism
+
+| Study and application | Model result | Materials |
+|---|---|---|
+| [Controlling overflow in training packs](training-pack-overflow/) | 55 to 896/29 regret units | [Paper](training-pack-overflow/Paper.pdf) · [Lean](training-pack-overflow/Proof.lean) |
+| [Finding pipeline bottlenecks](pipeline-stage-cuts/) | 5 to 42/13 regret units | [Paper](pipeline-stage-cuts/Paper.pdf) · [Lean](pipeline-stage-cuts/Proof.lean) |
+| [Where to save two activations](activation-replay/) | 12 to 255/32 regret units | [Paper](activation-replay/Paper.pdf) · [Lean](activation-replay/Proof.lean) |
+| [When to release gradient buckets](gradient-bucket-cuts/) | 2 to 12/7 regret units | [Paper](gradient-bucket-cuts/Paper.pdf) · [Lean](gradient-bucket-cuts/Proof.lean) |
+| [Ordering activation releases](activation-release/) | 16 to 374/31 regret units | [Paper](activation-release/Paper.pdf) · [Lean](activation-release/Proof.lean) |
 
 ## Finite comparisons across seven fields
 

@@ -2,6 +2,12 @@
 
 RahSwe · Unrefereed research note · Branching networks
 
+## Practical example in plain language
+
+A telecom planner can count endpoints attached to each junction before allocating spare ports. A network summary can overlook several endpoints concentrated at one site.
+
+## Study materials
+
 [Illustrated paper](Paper.pdf) · [Lean proof](Proof.lean) · [Exhaustive search](check.py) · [Search results](results.txt)
 
 A junction serving three terminals needs more direct connections than one serving two. Even knowing the distribution of farthest distances and all single-edge split sizes does not settle this local requirement.

@@ -2,6 +2,12 @@
 
 RahSwe · 30 December 2026 · Unrefereed
 
+## Practical example in plain language
+
+When a reconstructed sample might carry current, test for an unbroken path or take an extra measurement. Eight projections and the outline length can still leave connectivity uncertain.
+
+## Study materials
+
 [Paper (PDF)](Paper.pdf) · [Lean certificate](Proof.lean) · [Python calculation](check.py) · [Results](results.txt)
 
 ![Eight projections agree. Only the image on the left has a continuous occupied path between the side boundaries.](Figure.png)

@@ -2,6 +2,12 @@
 
 RahSwe · 30 December 2026 · Unrefereed research note
 
+## Practical example in plain language
+
+When two vibration models predict the same frequencies, measure how each responds to coupling across two links before selecting a model for a chain of sensors.
+
+## Study materials
+
 [Paper](Paper.pdf) · [Lean proof](Proof.lean) · [Python check](check.py) · [Results](results.txt)
 
 ## When a longer interaction reveals the difference

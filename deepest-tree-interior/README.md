@@ -2,6 +2,12 @@
 
 RahSwe · Unrefereed research note · Branching networks
 
+## Practical example in plain language
+
+A maintenance crew can measure the longest distance from an interior junction to a terminal before placing emergency equipment. Terminal data alone may hide an isolated spot.
+
+## Study materials
+
 [Illustrated paper](Paper.pdf) · [Lean proof](Proof.lean) · [Exhaustive search](check.py) · [Search results](results.txt)
 
 If a signal starts at every terminal of a branched line and traverses one link per tick, the final arrival time differs. Unlabeled terminal distances omit where the junctions sit.

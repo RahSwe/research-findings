@@ -2,6 +2,12 @@
 
 RahSwe · Unrefereed research note · Allocation and inequality
 
+## Practical example in plain language
+
+A warehouse can round each customer’s load up to whole dedicated bins before booking a truck. A single inequality score can leave the driver one bin short.
+
+## Study materials
+
 [Illustrated paper](Paper.pdf) · [Lean proof](Proof.lean) · [Exhaustive search](check.py) · [Search results](results.txt)
 
 When shipments cannot mix, rounding order by order changes the capacity budget. An inequality statistic on lot sizes misses where orders cross multiples of the container size.

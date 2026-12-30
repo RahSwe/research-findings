@@ -2,6 +2,12 @@
 
 RahSwe · 30 December 2026 · Unrefereed research note
 
+## Practical example in plain language
+
+An election software team can test how much ballot ordering information a stored summary must retain to reproduce a runoff. Use synthetic profiles to test winner reconstruction.
+
+## Study materials
+
 [Paper](Paper.pdf) · [Lean proof](Proof.lean) · [Python check](check.py) · [Results](results.txt)
 
 ## The same published totals can point to different winners

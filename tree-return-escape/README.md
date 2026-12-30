@@ -2,6 +2,12 @@
 
 RahSwe · 30 December 2026 · Unrefereed research note
 
+## Practical example in plain language
+
+A lab tracking particles in branching channels can add an exit detector alongside the return sensor. Identical return readings can hide a threefold difference in early escape.
+
+## Study materials
+
 [Paper](Paper.pdf) · [Lean proof](Proof.lean) · [Python check](check.py) · [Results](results.txt)
 
 ## A return sensor can miss a nearby exit

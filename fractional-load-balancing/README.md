@@ -2,6 +2,12 @@
 
 RahSwe · Unrefereed research note · Allocation and inequality
 
+## Practical example in plain language
+
+A scheduler splitting work between servers can compute the actual fractional transfer needed before reserving bandwidth. Equal spread does not imply equal rebalancing effort.
+
+## Study materials
+
 [Illustrated paper](Paper.pdf) · [Lean proof](Proof.lean) · [Exhaustive search](check.py) · [Search results](results.txt)
 
 A scheduler using only squared load imbalance can budget too little migration work. This calculation assumes divisible work and equal transfer costs between all locations.
