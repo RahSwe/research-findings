@@ -16,7 +16,7 @@ A numerical researcher estimating a missing matrix trace from high powers can pu
 
 Let $U$ have Haar probability distribution on $\mathrm{USp}(6)$ and write $T_j = \mathrm{tr}(U^j)$. How accurately can we estimate $T_1$ using products $T_j T_{j+1}$ at high degrees?
 
-For $N \ge 5$ consecutive products starting at degree $n \ge 9$, the minimum mean squared error over deterministic real weights of sum one has leading term $840/N^3$. Parabolic weights attain this leading constant.
+For $N \ge 5$ consecutive products starting at degree $n \ge 9$, the infimum of mean squared error over deterministic real weights of sum one has leading term $840/N^3$. Parabolic weights attain this leading constant.
 
 Each numbered directory contains a `Proof.lean` file, a summary and a data table.
 
@@ -34,6 +34,8 @@ Each numbered directory contains a `Proof.lean` file, a summary and a data table
 
 ## Scope of verification
 
-Lean checks the signed determinant calculation and finite risk bounds. A second build proves a polynomial Haar integration formula and reduces mixed trace products to that formula. The paper connects these calculations analytically and derives the limit. The interpretation over primes assumes full Sato–Tate equidistribution.
+[The complete Lean proof](lean/HaarRisk.lean) connects Haar integration to the signed determinant recurrence and computes the expected squared error. For each fixed starting degree at least nine, `optimalHaar` proves that multiplying the optimal error and the parabolic estimator’s error by N³ gives two sequences converging to 840. See the [proof guide](lean/#from-haar-integration-to-the-optimal-error) and [verification record](lean/Optimality-verification.txt).
+
+The interpretation over primes assumes full Sato–Tate equidistribution.
 
 See [provenance and credits](lean/README.md#attribution-and-scope) for prior work and AI assistance.

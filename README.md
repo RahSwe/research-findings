@@ -227,7 +227,7 @@ Each directory contains one study, its paper, supporting proofs and reproduction
 
 | Study | Paper | Lean verification |
 |---|---|---|
-| [Trace reconstruction in USp(6)](usp6-adjacent-traces/) | [PDF](usp6-adjacent-traces/Adjacent-traces.pdf) | [Reconstruction identities and Haar moments](usp6-adjacent-traces/lean/) |
+| [Trace reconstruction in USp(6)](usp6-adjacent-traces/) | [PDF](usp6-adjacent-traces/Adjacent-traces.pdf) | [Haar risk and optimal limits](usp6-adjacent-traces/lean/HaarRisk.lean) |
 | [Connectivity from eight projections](tomography-connectivity/) | [PDF](tomography-connectivity/Paper.pdf) | [Two 18 × 25 images](tomography-connectivity/Proof.lean) |
 | [Triple correlations and local scans](diffraction-triple-correlations/) | [PDF](diffraction-triple-correlations/Paper.pdf) | [The 72-site pair and its threshold](diffraction-triple-correlations/Proof.lean) |
 | [Ising spin-flip acceptance](ising-spin-flip-dynamics/) | [PDF](ising-spin-flip-dynamics/Paper.pdf) | [Histograms and polynomial factorization](ising-spin-flip-dynamics/Proof.lean) |

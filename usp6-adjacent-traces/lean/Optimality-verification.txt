@@ -1,0 +1,56 @@
+RahSwe · Haar risk verification · 30 December 2026
+Lean (version 4.34.0, arm64-apple-darwin24.6.0, commit 293d5d0c0c3f3dded4688b3ccd6a33939ac5102b, Release)
+mathlib 5ed2965256430c3649e86755f9576b54eca72435
+Reproduction command from this directory
+sh check-haar.sh /absolute/path/to/mathlib
+
+The following declarations were inspected in a fresh Lean process importing HaarRisk.
+
+def OMA.USp.Rows.mse : [inst : MeasurableSpace ↥OMA.S_oeis_a138540.USp6] →
+  MeasureTheory.Measure ↥OMA.S_oeis_a138540.USp6 → ℕ → ℕ → (ℕ → ℝ) → ℝ :=
+fun [MeasurableSpace ↥OMA.S_oeis_a138540.USp6] μ n N w =>
+  ∫ (A : ↥OMA.S_oeis_a138540.USp6), (∑ i ∈ Finset.range N, w i * (tr (n + i) A * tr (n + i + 1) A) - tr 1 A) ^ 2 ∂μ
+def Recovery.admissible : ℕ → (ℕ → ℝ) → Prop :=
+fun N w => (∀ i ≥ N, w i = 0) ∧ Recovery.sum w N = 1
+def Recovery.best : (ℕ → (ℕ → ℝ) → ℝ) → ℕ → ℝ :=
+fun f N => sInf {y | ∃ w, Recovery.admissible N w ∧ y = f N w}
+def Recovery.taper : ℕ → ℕ → ℝ :=
+fun N i => ↑(Recovery.pad N (Recovery.parabola N) i) / ↑(Recovery.sum (Recovery.pad N (Recovery.parabola N)) N)
+OMA.USp.Rows.haarWalk [MeasurableSpace ↥OMA.S_oeis_a138540.USp6] [BorelSpace ↥OMA.S_oeis_a138540.USp6]
+  (μ : MeasureTheory.Measure ↥OMA.S_oeis_a138540.USp6) [μ.IsHaarMeasure] [MeasureTheory.IsProbabilityMeasure μ]
+  (ns : List ℕ) :
+  ∫ (A : ↥OMA.S_oeis_a138540.USp6), (List.map (fun k => (OMA.USp.mat A ^ k).trace) ns).prod ∂μ =
+    ↑(M (List.map Nat.cast ns))
+OMA.USp.Rows.haarRisk [MeasurableSpace ↥OMA.S_oeis_a138540.USp6] [BorelSpace ↥OMA.S_oeis_a138540.USp6]
+  (μ : MeasureTheory.Measure ↥OMA.S_oeis_a138540.USp6) [μ.IsHaarMeasure] [MeasureTheory.IsProbabilityMeasure μ] (n : ℕ)
+  (hn : 9 ≤ n) (N : ℕ) (w : ℕ → ℝ) (hw : Recovery.admissible N w) : mse μ n N w = Recovery.risk w N
+OMA.USp.Rows.finiteHaar [MeasurableSpace ↥OMA.S_oeis_a138540.USp6] [BorelSpace ↥OMA.S_oeis_a138540.USp6]
+  (μ : MeasureTheory.Measure ↥OMA.S_oeis_a138540.USp6) [μ.IsHaarMeasure] [MeasureTheory.IsProbabilityMeasure μ]
+  (n N : ℕ) (hn : 9 ≤ n) (hN : 5 ≤ N) :
+  840 / ((↑N + 5) ^ 3 - (↑N + 5)) ≤ Recovery.best (mse μ n) N ∧
+    Recovery.best (mse μ n) N ≤ mse μ n N (Recovery.taper N) ∧ mse μ n N (Recovery.taper N) ≤ 840 / ↑N ^ 3
+OMA.USp.Rows.optimalHaar [MeasurableSpace ↥OMA.S_oeis_a138540.USp6] [BorelSpace ↥OMA.S_oeis_a138540.USp6]
+  (μ : MeasureTheory.Measure ↥OMA.S_oeis_a138540.USp6) [μ.IsHaarMeasure] [MeasureTheory.IsProbabilityMeasure μ] (n : ℕ)
+  (hn : 9 ≤ n) :
+  Filter.Tendsto (fun N => ↑N ^ 3 * Recovery.best (mse μ n) N) Filter.atTop (nhds 840) ∧
+    Filter.Tendsto (fun N => ↑N ^ 3 * mse μ n N (Recovery.taper N)) Filter.atTop (nhds 840)
+'OMA.USp.Rows.haarWalk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.USp.Rows.haarRisk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.USp.Rows.finiteHaar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.USp.Rows.optimalHaar' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+SHA-256 of the proof sources
+46316a4b1b782598e52060919ea920296990feacf3b6f7aae2ad87f9381f8656  Moments.lean
+5052b9e7776a9340eb4559f048fb16019ea1562304be8ec300805ebfadd3422c  Optimal.lean
+464df8b7d3b07ec031dffdcfd5f656c5d31efe31446922b0613fe29b17a85f6d  Rates.lean
+446dd7d4abed896cd328504f8f61f6c0f5a89b3374b42b7ab2b8082c60e616c1  Stability.lean
+6a347999bda72df9629a1ab22adb5419621e4c0024b1a68b43c77fe6b8dd123c  Bridge.lean
+fb8ccfa8b813d1fd5b4cecf796efd57e56c5af0368d715844c9891db543cd3a1  Weyl.lean
+e5099264fa69950acde426037d331684f3285a0731e1a6ff49316b5821bdaab2  Mixed.lean
+271c998fd0d49baaeadb178ed5873cf2bb156092dc3f342a26f54301a9751702  Sine.lean
+848aa6978eb99ff58db41e544a7a68adce10d2510c3ad03a2007cc54814ec013  Powers.lean
+dd24bf524876c5cd9afb18d64ea03d5326e7dc7ff43d6ce1c495cf47e59b7582  Determinant.lean
+80389688a3639e462258d81df3b1698786701eb247715cd6b0971918daa2790c  HaarWalk.lean
+2a92a6a56bcb5a8a8c6cd167ced036d6051d24559cd899dee1fa653abd731194  Limit.lean
+414dce9491400c10c7c865e3950f6907605423cab5db6350496dc3c9af232f0f  Quadratic.lean
+ddd26e1a3eda0cf4a7fb5b6b94c18d8f630d1537d8e3070e6a727695024a2d09  HaarRisk.lean

@@ -2,7 +2,7 @@
 
 RahSwe • 30 December 2026
 
-This archive accompanies the research note. It contains two separate Lean builds and an integer cross-check. The arithmetic application assumes full USp(6) Sato–Tate equidistribution. Nothing here proves that premise.
+This archive accompanies the research note. It includes a standalone Std check, a complete mathlib proof of the Haar risk limits and an integer cross-check. The arithmetic application assumes full USp(6) Sato–Tate equidistribution. Nothing here proves that premise.
 
 ## Reproduce the checks
 
@@ -15,21 +15,28 @@ Install Lean 4.34.0 with elan. With lean and lake on PATH, run the following com
 
 You may pass an absolute path to an existing mathlib checkout as the first argument of check-haar.sh. The script checks the exact revision 5ed2965256430c3649e86755f9576b54eca72435. Building the second part requires the complete mathlib cache. The Python cross-check needs Python 3 and the standard library only.
 
-The first script compiles the five shared Std modules and checks the local `Proof.lean` in findings 01–05. The second compiles the three mathlib modules and checks finding 06. The local files import shared theorems, so keep the directory structure intact.
+The first script compiles the five shared Std modules and checks the local `Proof.lean` in findings 01–05. The second checks finding 06 and builds the complete optimality proof from the shared Std and mathlib sources. The local files import shared theorems, so keep the directory structure intact.
 
 ## Reading the proofs
 
 - Moments.lean defines a signed row-shift evaluation of an alternating determinant.
 - Stability.lean certifies it for any starting degree at least nine and any nonnegative lag, using affine expressions for the row exponents. The signed shifts have to stay within determinant support.
 - Optimal.lean proves the lower bound for arbitrary unit-mass weights via discrete differences in a linearly ordered commutative ring.
-- Rates.lean and Bridge.lean establish the exact lag sums and the parabolic upper bound with denominators cleared. The variance definition is a lag sum. The paper derives its expectation interpretation.
+- Rates.lean and Bridge.lean establish the exact lag sums and the parabolic upper bound with denominators cleared. The variance definition is a lag sum. HaarRisk.lean proves the expectation formula for real weights.
 - Weyl.lean adapts the polynomial Haar integration theorem I_eq_J and the sixth moment by wE7. Its USp6 definition is from the Left to Solve statement credited to max-otc. The original problem theorem and its table are excluded. There is no import of a challenge file with an assumed solution.
 - Corrected.lean addresses powers of the ordinary trace, with exponents zero through 35. These are distinct from traces of matrix powers.
 - Mixed.lean addresses products of traces of matrix powers of arbitrary finite degrees. The target Jf is an exact rational functional on polynomials in the three elementary coefficients.
 - chamber.py computes the 36 ordinary trace moments separately using returning walks in a rank-three Weyl chamber. It also prints rank-two counts to check the scope of the catalogue error.
 - check.py is a separate check of the signed recurrence for small ranks.
 
-The identification of the two evaluations (the polynomial functional and the signed shift recurrence) uses the written Weyl determinant argument. The finite inequalities imply the limiting constant by an ordinary squeeze. These steps are not represented as a single Lean theorem.
+## From Haar integration to the optimal error
+
+1. [Sine.lean](Sine.lean) uses integration by parts to prove orthogonality for signed Chebyshev rows. [Powers.lean](Powers.lean) factors the reciprocal trace recurrence into three quadratic recurrences.
+2. [Determinant.lean](Determinant.lean) pairs the rows with the Vandermonde determinant. [HaarWalk.lean](HaarWalk.lean) proves `OMA.USp.Rows.haarWalk` for every finite list of nonnegative powers, including repeated powers.
+3. [Quadratic.lean](Quadratic.lean) expands the integrated square using the covariance at each lag. [Limit.lean](Limit.lean) normalizes the integer parabolic weights, bounds the infimum over signed real weights and proves the squeeze.
+4. [HaarRisk.lean](HaarRisk.lean) proves that the traces are real and computes the Haar residual covariance. The theorem `haarRisk` identifies the literal integrated squared error with the lag formula. The theorem `finiteHaar` gives the finite bounds. The theorem `optimalHaar` proves that both scaled errors converge to 840 for each fixed starting degree at least nine.
+
+The estimators use deterministic weights of sum one. Lean indexes observations from zero, so the first product is the trace at degree n times the trace at degree n+1. The infimum ranges over real sequences that vanish from index N onward. No assumption of independence between observations is used. See the [verification record](Optimality-verification.txt).
 
 ## Attribution and scope
 
