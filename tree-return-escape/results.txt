@@ -1,0 +1,5 @@
+Return probabilities, times 0 through 13: 1 0 3/8 0 17/64 0 121/512 0 915/4096 0 7043/32768 0 54585/262144 0
+First leaf hit at time 2: 3/8 1/8
+'Escape.treeData' depends on axioms: [propext]
+'Escape.equalReturns' depends on axioms: [propext]
+'Escape.exitGap' depends on axioms: [propext]

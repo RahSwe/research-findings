@@ -1,0 +1,11 @@
+Counter({'E': 8, 'C': 6, 'B': 4, 'A': 3, 'D': 2})
+Counter({'E': 8, 'C': 6, 'A': 5, 'B': 4})
+Counter({'A': 9, 'E': 8, 'C': 6})
+Counter({'A': 14, 'E': 9})
+Counter({'E': 8, 'C': 6, 'B': 4, 'A': 3, 'D': 2})
+Counter({'E': 8, 'C': 6, 'B': 5, 'A': 4})
+Counter({'B': 9, 'E': 8, 'C': 6})
+Counter({'B': 14, 'E': 9})
+General trade passed for subset sizes 2 through 9.
+'Runoff.sameData' depends on axioms: [propext]
+'Runoff.paths' does not depend on any axioms

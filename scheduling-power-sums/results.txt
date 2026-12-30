@@ -1,0 +1,3 @@
+(1, 41, [8, 132, 3564, 113112, 3918468, 143674152]) 66 67
+Anchor family passed for degrees 1 through 8.
+'Scheduling.separation' does not depend on any axioms

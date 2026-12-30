@@ -1,0 +1,11 @@
+Counter() Counter()
+Counter() Counter()
+Counter() Counter()
+Counter() Counter()
+Counter() Counter()
+Counter() Counter({(2, 4): 6})
+Counter() Counter({(3, 4): 21})
+Counter({(2, 2): 8}) Counter({(2, 4): 72, (4, 4): 48, (2, 6): 40})
+'Chain.compositions' does not depend on any axioms
+'Chain.nearest' depends on axioms: [propext]
+'Chain.split' depends on axioms: [propext]
