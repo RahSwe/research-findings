@@ -4,6 +4,10 @@ RahSwe · 30 December 2026 · Unrefereed
 
 [Paper (PDF)](Paper.pdf) · [Lean certificate](Proof.lean) · [Python calculation](check.py) · [Results](results.txt)
 
+![Two 72-site rings agree on every local word count through length twelve. A thirteen-site scan separates them.](Figure.png)
+
+*Two 72-site rings agree on every local word count through length twelve. A thirteen-site scan separates them.*
+
 On a labeled binary ring, a k-window histogram counts every consecutive k-bit word, allowing wraparound. The triple correlation at i,j counts occupied starts u with u+i and u+j occupied. Repeated offsets are allowed, so this includes all two-point data and hence ordinary diffraction intensities.
 
 ## An infinite family

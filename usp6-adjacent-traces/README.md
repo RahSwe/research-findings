@@ -4,6 +4,10 @@ RahSwe · 30 December 2026 · Unrefereed research note
 
 [Read the paper](Adjacent-traces.pdf) · [Reproduce the Lean proofs](lean/) · [Verification report](lean/Verification.txt) · [Haar checks](lean/Haar-verification.txt)
 
+![At 100 observations, the parabolic estimator gives the middle products much more weight than the endpoints.](Figure.png)
+
+*At 100 observations, the parabolic estimator gives the middle products much more weight than the endpoints.*
+
 Let $U$ have Haar probability distribution on $\mathrm{USp}(6)$ and write $T_j = \mathrm{tr}(U^j)$. How accurately can we estimate $T_1$ using products $T_j T_{j+1}$ at high degrees?
 
 For $N \ge 5$ consecutive products starting at degree $n \ge 9$, the minimum mean squared error over deterministic real weights of sum one has leading term $840/N^3$. Parabolic weights attain this leading constant.

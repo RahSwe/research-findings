@@ -4,6 +4,10 @@ RahSwe · 30 December 2026 · Unrefereed
 
 [Paper (PDF)](Paper.pdf) · [Lean certificate](Proof.lean) · [Python calculation](check.py) · [Results](results.txt)
 
+![The two graphs give the same equilibrium counts but different average acceptance rates for proposed spin flips.](Figure.png)
+
+*The two graphs give the same equilibrium counts but different average acceptance rates for proposed spin flips.*
+
 Consider two undirected graphs on sites 0 through 6. Their edges are
 
     A   04  12  13  14  25  26  56

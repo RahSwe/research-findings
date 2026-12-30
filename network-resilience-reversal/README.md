@@ -4,6 +4,10 @@ RahSwe · 30 December 2026 · Unrefereed
 
 [Paper (PDF)](Paper.pdf) · [Lean certificate](Proof.lean) · [Python calculation](check.py) · [Results](results.txt)
 
+![Connected survivor sets out of all possible sets under each failure pattern. Changing the pattern reverses the better network.](Figure.png)
+
+*Connected survivor sets out of all possible sets under each failure pattern. Changing the pattern reverses the better network.*
+
 Compare two classical graphs on the same 4 by 4 site grid. The rook graph joins distinct sites in a common row or column. The Shrikhande graph joins differences ±(1,0), ±(0,1), ±(1,1) modulo four. They both have degree six, and every distinct pair has two common neighbors. Hence A² = 4I + 2J, where J is all ones. The constant vector has eigenvalue six and the other eigenvalues are ±2, with multiplicities fixed by the zero trace. The two adjacency spectra agree.
 
 Suppose four sites remain operational. Call the system functional if those sites induce a connected subgraph. Choose the survivor set uniformly within either of two scenarios. Both give every site the same marginal survival probability, one quarter.

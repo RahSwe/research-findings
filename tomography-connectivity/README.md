@@ -4,6 +4,10 @@ RahSwe · 30 December 2026 · Unrefereed
 
 [Paper (PDF)](Paper.pdf) · [Lean certificate](Proof.lean) · [Python calculation](check.py) · [Results](results.txt)
 
+![Eight projections agree. Only the image on the left has a continuous occupied path between the side boundaries.](Figure.png)
+
+*Eight projections agree. Only the image on the left has a continuous occupied path between the side boundaries.*
+
 In the two 18 by 25 binary images in [the output](results.txt), # is an occupied site. A connection can use horizontal or vertical nearest neighbors. The images each have 53 occupied sites, exposed perimeter 142, identical edge columns and identical line sums along eight directions. Only the first has a left-to-right connection. This is a geometric obstruction in an idealized connectivity model, not an experiment in a physical material.
 
 The primitive directions are (1,0), (0,1), (1,±1), (1,±2), (1,±4). For direction (a,b), the line index of pixel (x,y) is bx−ay. No averaging or rounding is involved.

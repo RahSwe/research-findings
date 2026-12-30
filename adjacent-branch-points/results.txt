@@ -1,0 +1,13 @@
+Size, configurations, summary classes, ambiguous classes, largest gap
+2 1 1 0 0
+3 1 1 0 0
+4 2 2 0 0
+5 3 3 0 0
+6 6 6 0 0
+7 11 11 0 0
+8 23 23 0 0
+9 47 43 3 1
+Gap, A, B, outcomes A and B, common summary: (1, (0, 0, 1, 2, 3, 4, 4, 2, 2), (0, 0, 1, 2, 3, 4, 4, 4, 3), 0, 1, ((1, 1, 1, 1, 1, 2, 2, 3, 4), (1, 1, 1, 1, 1, 2, 3, 4)))
+Original and remaining ambiguous groups, diagnostic for A and B: ((3, 2), 5, 5)
+
+'Witness.separation' depends on axioms: [propext]

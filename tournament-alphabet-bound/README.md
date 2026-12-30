@@ -4,6 +4,10 @@ RahSwe · 30 December 2026 · Unrefereed
 
 [Paper (PDF)](Paper.pdf) · [Lean certificate](Proof.lean) · [Python calculation](check.py) · [Results](results.txt) · [General Lean proof](General/Sharp.lean)
 
+![For fixed moment requirements an extra option increases the minimum alphabet only when the new option count is even.](Figure.png)
+
+*For fixed moment requirements an extra option increases the minimum alphabet only when the new option count is even.*
+
 ## Statement
 
 Fix a tournament on q labeled vertices. Let q ≥ 2, r ≥ 2 and m ≥ 1 be integers. A die is a strictly positive rational probability distribution on the same consecutive scores 0,…,m−1 as every other die. Rolls are independent. Require every die to have the moments of the discrete uniform law through degree r−1, including total mass. Score a comparison by the probability of winning minus the probability of losing, counting a tie as zero. Prescribe any orientation of every pair and require exactly the same positive margin on every oriented edge, with the size of that margin free.
