@@ -2,27 +2,18 @@
 
 Research notes, mathematical proofs and reproducible calculations by RahSwe.
 
-## Studies
+## Research index
 
-### [Reconstructing a trace from adjacent powers in USp(6)](usp6-adjacent-traces/)
-
-Five related findings on how the choice of observations and weights affects reconstruction error. The study also checks the first 36 moments of the trace against OEIS A138540.
-
-[Paper](usp6-adjacent-traces/Adjacent-traces.pdf) · [Findings and data](usp6-adjacent-traces/) · [Lean 4 proofs](usp6-adjacent-traces/lean/)
-
-The study is unrefereed. Its documentation distinguishes machine-checked statements, written arguments and conditional applications. It also details third-party contributions and the use of OpenAI Codex.
-
-## Five studies in discrete models
-
-These unrefereed papers describe constructed mathematical examples. The table identifies the scope of each Lean check. Each directory also contains a written argument and an independent Python calculation.
+Each directory contains one study, its paper, supporting proofs and reproduction instructions. These AI-assisted studies are unrefereed. The proof links identify what Lean checks. Each paper explains its assumptions and the scope of any further written arguments.
 
 | Study | Paper | Lean verification |
 |---|---|---|
-| [Connectivity from eight projections](01-tomography/) | [PDF](01-tomography/Paper.pdf) | [Two 18 × 25 images](01-tomography/Proof.lean) |
-| [Triple correlations and local scans](02-diffraction/) | [PDF](02-diffraction/Paper.pdf) | [The 72-site pair and its threshold](02-diffraction/Proof.lean) |
-| [Ising spin-flip acceptance](03-ising/) | [PDF](03-ising/Paper.pdf) | [Histograms and polynomial factorization](03-ising/Proof.lean) |
-| [Network reliability under correlated failures](04-resilience/) | [PDF](04-resilience/Paper.pdf) | [Graph parameters, survival counts and threshold](04-resilience/Proof.lean) |
-| [Tournaments with matching moments](05-tournaments/) | [PDF](05-tournaments/Paper.pdf) | [General theorem for all q, r ≥ 2](05-tournaments/General/Sharp.lean) |
+| [Trace reconstruction in USp(6)](usp6-adjacent-traces/) | [PDF](usp6-adjacent-traces/Adjacent-traces.pdf) | [Reconstruction identities and Haar moments](usp6-adjacent-traces/lean/) |
+| [Connectivity from eight projections](tomography-connectivity/) | [PDF](tomography-connectivity/Paper.pdf) | [Two 18 × 25 images](tomography-connectivity/Proof.lean) |
+| [Triple correlations and local scans](diffraction-triple-correlations/) | [PDF](diffraction-triple-correlations/Paper.pdf) | [The 72-site pair and its threshold](diffraction-triple-correlations/Proof.lean) |
+| [Ising spin-flip acceptance](ising-spin-flip-dynamics/) | [PDF](ising-spin-flip-dynamics/Paper.pdf) | [Histograms and polynomial factorization](ising-spin-flip-dynamics/Proof.lean) |
+| [Network reliability under correlated failures](network-resilience-reversal/) | [PDF](network-resilience-reversal/Paper.pdf) | [Graph parameters, survival counts and threshold](network-resilience-reversal/Proof.lean) |
+| [Tournaments with matching moments](tournament-alphabet-bound/) | [PDF](tournament-alphabet-bound/Paper.pdf) | [General theorem for all q, r ≥ 2](tournament-alphabet-bound/General/Sharp.lean) |
 
 ## Licenses
 
