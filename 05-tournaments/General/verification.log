@@ -1,0 +1,5 @@
+Lean (version 4.34.0, arm64-apple-darwin24.6.0, commit 293d5d0c0c3f3dded4688b3ccd6a33939ac5102b, Release)
+200eb208699a9b5d86b0d30b3f0774afc141d7210e8369b74bb68af4f50bf128  Sharp.lean
+'Dice.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dice.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+Both theorem checks passed.

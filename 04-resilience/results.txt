@@ -1,0 +1,7 @@
+rook [16, 48, 176, 620, 1968, 5040, 9664, 12228, 11296, 7992, 4368, 1820, 560, 120, 16, 1]
+Shrikhande [16, 48, 176, 668, 2160, 5344, 9760, 12240, 11296, 7992, 4368, 1820, 560, 120, 16, 1]
+Two pairs: 180 96
+Spread: 4 104
+'Resilience.spectra' depends on axioms: [propext]
+'Resilience.reversal' depends on axioms: [propext]
+'Resilience.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
