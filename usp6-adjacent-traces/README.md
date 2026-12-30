@@ -1,12 +1,14 @@
 # Reconstructing a trace from adjacent powers in USp(6)
 
-Richard Sahlberg · 30 December 2026 · Unrefereed research note
+RahSwe · 30 December 2026 · Unrefereed research note
 
 [Read the paper](Adjacent-traces.pdf) · [Reproduce the Lean proofs](lean/) · [Verification report](lean/Verification.txt) · [Haar checks](lean/Haar-verification.txt)
 
 Let $U$ have Haar probability distribution on $\mathrm{USp}(6)$ and write $T_j = \mathrm{tr}(U^j)$. How accurately can we estimate $T_1$ using products $T_j T_{j+1}$ at high degrees?
 
 For $N \ge 5$ consecutive products starting at degree $n \ge 9$, the minimum mean squared error over deterministic real weights of sum one has leading term $840/N^3$. Parabolic weights attain this leading constant.
+
+Each numbered directory contains a `Proof.lean` file, a summary and a data table.
 
 ## Five findings
 

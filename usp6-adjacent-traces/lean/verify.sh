@@ -13,3 +13,4 @@ do
   if grep -q sorryAx "$out/$module.log"; then exit 1; fi
 done
 echo "Five Lean modules passed"
+sh check-findings.sh ../0[1-5]-*

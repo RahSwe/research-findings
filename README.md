@@ -1,6 +1,6 @@
 # Research findings
 
-Research notes, mathematical proofs and reproducible calculations by Richard Sahlberg.
+Research notes, mathematical proofs and reproducible calculations by RahSwe.
 
 ## Studies
 

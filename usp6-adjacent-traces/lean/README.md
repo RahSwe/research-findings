@@ -1,12 +1,12 @@
 # Reconstructing a trace from adjacent powers in USp(6)
 
-Richard Sahlberg • 30 December 2026
+RahSwe • 30 December 2026
 
 This archive accompanies the research note. It contains two separate Lean builds and an integer cross-check. The arithmetic application assumes full USp(6) Sato–Tate equidistribution. Nothing here proves that premise.
 
 ## Reproduce the checks
 
-Install Lean 4.34.0 with elan. With lean and lake on PATH, run from the root of this archive
+Install Lean 4.34.0 with elan. With lean and lake on PATH, run the following commands from this directory in a checkout of the repository
 
     sh verify.sh
     git clone --depth 1 --branch v4.34.0 https://github.com/leanprover-community/mathlib4.git mathlib
@@ -14,6 +14,8 @@ Install Lean 4.34.0 with elan. With lean and lake on PATH, run from the root of 
     sh check-haar.sh
 
 You may pass an absolute path to an existing mathlib checkout as the first argument of check-haar.sh. The script checks the exact revision 5ed2965256430c3649e86755f9576b54eca72435. Building the second part requires the complete mathlib cache. The Python cross-check needs Python 3 and the standard library only.
+
+The first script compiles the five shared Std modules and checks the local `Proof.lean` in findings 01–05. The second compiles the three mathlib modules and checks finding 06. The local files import shared theorems, so keep the directory structure intact.
 
 ## Reading the proofs
 
@@ -35,4 +37,4 @@ The published challenge table at https://github.com/lefttosolve2/open-math-agent
 
 Weyl.lean is derived from https://github.com/open-math-left-to-solve/open-math-agents/blob/cb18260bd4ce0db2ffe9bb6fb99eca7406ad3a4f/proofs/oeis-a138540.lean. See the source headers, LICENSE and NOTICE. New code is released under Apache-2.0. The accompanying research note is licensed separately under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
-Richard Sahlberg directed the study and reports Lean checks. OpenAI Codex assisted with the mathematical derivations, source review, programming, proof checking and drafting. This work has not been peer reviewed.
+RahSwe directed the study and reports Lean checks. OpenAI Codex assisted with the mathematical derivations, source review, programming, proof checking and drafting. This work has not been peer reviewed.

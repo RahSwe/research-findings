@@ -1,6 +1,6 @@
 import Weyl
 -- SPDX-License-Identifier: Apache-2.0
--- Richard Sahlberg, 2026. Generalizes the sixth-moment argument by wE7
+-- RahSwe, 2026. Generalizes the sixth-moment argument by wE7
 -- in Left to Solve PR 255661. See NOTICE and Weyl.lean for attribution.
 namespace OMA.USp
 open Matrix MvPolynomial MeasureTheory OMA.S_oeis_a138540

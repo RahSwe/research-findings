@@ -14,4 +14,5 @@ for name in Weyl Corrected Mixed; do
   grep 'depends on axioms' "$out/$name.log"
   if grep -q 'sorryAx' "$out/$name.log"; then exit 1; fi
 done
+sh check-findings.sh ../06-*
 python3 chamber.py

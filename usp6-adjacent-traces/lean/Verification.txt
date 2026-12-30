@@ -18,3 +18,13 @@ Checking Bridge
 'Recovery.weightSum' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Recovery.finiteUpper' depends on axioms: [propext, Classical.choice, Quot.sound]
 Five Lean modules passed
+Checking 01-three-way-dependence/Proof.lean
+'Findings.threeWay' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking 02-residual-covariance/Proof.lean
+'Findings.cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking 03-sampling-stride/Proof.lean
+'Findings.strideOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking 04-parabolic-weights/Proof.lean
+'Findings.parabolicRisk' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking 05-optimality/Proof.lean
+'Findings.optimalityBounds' depends on axioms: [propext, Classical.choice, Quot.sound]

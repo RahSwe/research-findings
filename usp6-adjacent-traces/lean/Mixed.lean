@@ -2,7 +2,7 @@ import Weyl
 set_option maxRecDepth 4096
 set_option maxHeartbeats 1500000
 -- SPDX-License-Identifier: Apache-2.0
--- Richard Sahlberg, 2026. See Weyl.lean for upstream attribution.
+-- RahSwe, 2026. See Weyl.lean for upstream attribution.
 namespace OMA.USp
 open Matrix MvPolynomial MeasureTheory OMA.S_oeis_a138540
 
